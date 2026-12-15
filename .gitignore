@@ -118,3 +118,5 @@ mariadb-data/
 *.dump
 *.sql.bak
 *.sql.zip
+.kilo/
+/desktop/public/logo.png
